@@ -28,3 +28,4 @@ The `useRefHistory` composable should:
 
 ![Screenshot of the solution](https://images.certificates.dev/csvd-training-code-challenge-7.gif)
 "# use-ref-history-2-senior-cert" 
+"# use-ref-history-2-senior-cert" 
